@@ -1,19 +1,34 @@
 # Pykurento
 
-##We are no longer actively developing this project. Sorry to those who were interested. Feel free to fork.
+## Yo, Listen Up - I Got Something to Say
 
+I'm no longer actively developing this project, it's true  
+Sorry to those who were interested, but I'm passing the mic to you  
+Feel free to fork it, take it, make it your own  
+'Cause I'm moving on, leaving this code zone  
 
-Pykurento is a [Kurento](http://www.kurento.org/docs/5.0.3/what_is_kurento.html) client written in python and uses the [websocket-client](https://github.com/liris/websocket-client) library for its transport layer.
+## What Is This Ill Creation?
 
-## Installing
+So check it - I built this [Kurento](http://www.kurento.org/docs/5.0.3/what_is_kurento.html) client in Python, that's right  
+Using [websocket-client](https://github.com/liris/websocket-client) for my transport layer so tight  
+I call it Pykurento and I'm mighty proud  
+Of this code I'm dropping on the crowd  
+
+## Installing My Sounds
+
+Yo, if you want to get down with my creation  
+Just run this command, no hesitation:
 
 ```
 pip install git+https://github.com/minervaproject/pykurento.git#egg=pykurento
 ```
 
-## Usage
+## How I Use It
 
-Here's a simple example of a loopback pipeline created in a tornado request handler.
+Let me show you how I rock a loopback pipeline  
+In a tornado request handler - it's so fine  
+Check out my example, it's simple and clean  
+The illest code you've ever seen:
 
 ```python
 from pykurento import KurentoClient, media
@@ -34,12 +49,14 @@ class LoopbackHandler(tornado.web.RequestHandler):
     self.finish(str(sdp_answer))
 ```
 
-[Source for loopback.html](https://github.com/minervaproject/pykurento/blob/master/examples/views/loopback.html)
+[Peep my loopback.html source](https://github.com/minervaproject/pykurento/blob/master/examples/views/loopback.html)
 
+## How I Develop This Joint
 
-## Developing
+### Getting My Source and Dependencies
 
-### Source and deps
+Yo, here's how I grab the source code, word  
+These are the commands - haven't you heard?
 
 ```
 git clone https://github.com/minervaproject/pykurento
@@ -47,24 +64,35 @@ cd ./pykurento
 pip install -r examples/requirements.txt
 ```
 
-### Running the examples
+### Running My Examples (That's How I Roll)
+
+When I want to run my examples, I just type:
 
 ```
 ./examples/app.py
 ```
 
-or
+Or if I'm feeling different, switching up my game:
 
 ```
 PORT=8080 ./examples/app.py
 ```
 
-There is an assumption in the examples that your KMS address is localhost:8888. The easiest way during development to make this work is to setup an ssh tunnel to your media server.
+Now listen up, 'cause here's the deal  
+My examples assume KMS is localhost:8888, that's for real  
+The easiest way I make this work during my development session  
+Is setting up an SSH tunnel - that's my progression:
 
 ```
 ssh -nNT -i <identity file> -L 8888:localhost:8888 <user>@<server address>
 ```
 
-## License
-As with Kurento, this client is released under the terms of [LGPL version 2.1](http://www.gnu.org/licenses/lgpl-2.1.html) license.
+## My License (Keepin' It Legal)
+
+Just like Kurento, I'm releasing this under [LGPL version 2.1](http://www.gnu.org/licenses/lgpl-2.1.html)  
+'Cause I believe in free software, and sharing's how it's done  
+
+---
+
+*No sleep till Brooklyn! No sleep till... my code compiles!*
 
