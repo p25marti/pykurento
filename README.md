@@ -1,3 +1,4 @@
+<!-- Maintainer: Paul Martins -->
 # Pykurento
 
 ##We are no longer actively developing this project. Sorry to those who were interested. Feel free to fork.
